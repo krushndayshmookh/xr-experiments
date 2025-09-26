@@ -1,0 +1,22 @@
+{
+  "name": "drawing-tool",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "aframe": "^1.7.1",
+    "aframe-blink-controls": "^0.4.3",
+    "aframe-extras": "^7.5.4",
+    "super-hands": "^3.0.5",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.3",
+    "vite": "^6.3.5"
+  }
+}
