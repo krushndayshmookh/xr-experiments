@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/dist
+**/.vscode
+**/README.md
+k8s
+scripts
+Dockerfile
+.dockerignore
